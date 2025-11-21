@@ -1,0 +1,8 @@
+C:\Users\Vitor\Desktop\Programacao\ListadeVetores\bin\Debug\ListadeVetores.exe.config
+C:\Users\Vitor\Desktop\Programacao\ListadeVetores\bin\Debug\ListadeVetores.exe
+C:\Users\Vitor\Desktop\Programacao\ListadeVetores\bin\Debug\ListadeVetores.pdb
+C:\Users\Vitor\Desktop\Programacao\ListadeVetores\obj\Debug\ListadeVetores.csproj.AssemblyReference.cache
+C:\Users\Vitor\Desktop\Programacao\ListadeVetores\obj\Debug\ListadeVetores.csproj.CoreCompileInputs.cache
+C:\Users\Vitor\Desktop\Programacao\ListadeVetores\obj\Debug\ListadeVetores.exe
+C:\Users\Vitor\Desktop\Programacao\ListadeVetores\obj\Debug\ListadeVetores.pdb
+C:\Users\Vitor\Desktop\Programacao\ListadeVetores\obj\Debug\ListadeVetores.exe.config
